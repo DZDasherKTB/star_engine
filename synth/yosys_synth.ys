@@ -1,0 +1,37 @@
+# ============================================================
+# yosys_synth.ys — Yosys Synthesis Script for STAR Engine
+# IIT Jammu, 2026
+#
+# Usage:
+#   cd star_engine/synth
+#   yosys yosys_synth.ys
+#
+# Requires: Nangate45 open-source cell library (or similar)
+# ============================================================
+
+# Read all RTL sources
+read_verilog -sv ../rtl/mac_pe.sv
+read_verilog -sv ../rtl/systolic_array.sv
+read_verilog -sv ../rtl/online_softmax.sv
+read_verilog -sv ../rtl/pv_multiply.sv
+read_verilog -sv ../rtl/star_top.sv
+
+# Synthesise top-level module
+synth -top star_top -flatten
+
+# Technology mapping (use generic for now; replace with PDK cells)
+# For Nangate45: abc -liberty nangate45.lib
+abc -g AND,OR,XOR,MUX
+
+# Optimisation passes
+opt -full
+clean
+
+# Report statistics
+stat -width
+
+# Write netlist
+write_verilog -noattr star_top_synth.v
+
+# Report timing (critical path)
+tee -q timing_report.txt stat -width

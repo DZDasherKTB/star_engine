@@ -1,0 +1,16 @@
+{
+  "key": "gpt-neo",
+  "display": "GPT-Neo-125M",
+  "hf_id": "EleutherAI/gpt-neo-125m",
+  "family": "gpt-neo",
+  "params_M": 125,
+  "n_heads": 12,
+  "n_kv": 12,
+  "d_model": 768,
+  "d_head": 64,
+  "causal": true,
+  "quant": "fp16",
+  "n_iter": 10,
+  "T": 8,
+  "summary": {}
+}

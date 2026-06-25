@@ -1,0 +1,66 @@
+{
+  "bert-base": {
+    "config": {
+      "name": "bert-base-uncased",
+      "family": "BERT",
+      "nl": 12,
+      "nh": 12,
+      "d": 768,
+      "dh": 64,
+      "df": 3072,
+      "ms": 512,
+      "causal": false,
+      "v": 30522
+    },
+    "avg_red": 0.46153846153846156,
+    "avg_err": 0.026335198432207108
+  },
+  "bert-large": {
+    "config": {
+      "name": "bert-large-uncased",
+      "family": "BERT",
+      "nl": 24,
+      "nh": 16,
+      "d": 1024,
+      "dh": 64,
+      "df": 4096,
+      "ms": 512,
+      "causal": false,
+      "v": 30522
+    },
+    "avg_red": 0.46153846153846156,
+    "avg_err": 0.04509071260690689
+  },
+  "gpt2-small": {
+    "config": {
+      "name": "gpt2-small",
+      "family": "GPT-2",
+      "nl": 12,
+      "nh": 12,
+      "d": 768,
+      "dh": 64,
+      "df": 3072,
+      "ms": 1024,
+      "causal": true,
+      "v": 50257
+    },
+    "avg_red": 0.46153846153846156,
+    "avg_err": 0.08890461921691895
+  },
+  "gpt2-medium": {
+    "config": {
+      "name": "gpt2-medium",
+      "family": "GPT-2",
+      "nl": 24,
+      "nh": 16,
+      "d": 1024,
+      "dh": 64,
+      "df": 4096,
+      "ms": 1024,
+      "causal": true,
+      "v": 50257
+    },
+    "avg_red": 0.46153846153846156,
+    "avg_err": 0.42819228768348694
+  }
+}

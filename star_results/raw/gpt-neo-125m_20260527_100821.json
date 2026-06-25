@@ -1,0 +1,50 @@
+{
+  "model_key": "gpt-neo-125m",
+  "display": "GPT-Neo-125M  [EleutherAI]",
+  "hf_id": "EleutherAI/gpt-neo-125m",
+  "params_M": 125,
+  "family": "gpt-neo",
+  "n_layers": 12,
+  "n_heads": 12,
+  "n_kv_heads": 12,
+  "d_model": 768,
+  "d_head": 64,
+  "causal": true,
+  "seq_lens": [
+    64,
+    128,
+    256,
+    512,
+    1024
+  ],
+  "n_iter": 2,
+  "tile": 8,
+  "device": "cuda",
+  "quant_mode": "fp16",
+  "total_time_s": 2.9758733970011235,
+  "summary": {},
+  "seeds": [
+    {
+      "iteration": 1,
+      "seed": 14702,
+      "by_seq": {
+        "64": [],
+        "128": [],
+        "256": [],
+        "512": [],
+        "1024": []
+      }
+    },
+    {
+      "iteration": 2,
+      "seed": 14755,
+      "by_seq": {
+        "64": [],
+        "128": [],
+        "256": [],
+        "512": [],
+        "1024": []
+      }
+    }
+  ]
+}
